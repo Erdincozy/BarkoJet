@@ -15,6 +15,8 @@ Ana sayfa: https://erdincozy.github.io/BarkoJet/ · Gizlilik: https://erdincozy.
 
 ## Ekran Görüntüleri
 
+![Windows tanıtım](gorseller/tanitim-windows.png)
+
 ![Ana ekran (açık)](gorseller/ana-ekran-acik.png)
 
 ![Ana ekran (koyu)](gorseller/ana-ekran-koyu.png)
