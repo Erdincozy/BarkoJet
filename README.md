@@ -9,7 +9,6 @@ BarkoJet, işletme içi ön muhasebe, stok, barkod ve satış takibi programıd�
 - **Android:** [BarkoJet-v6.6.apk](https://github.com/Erdincozy/BarkoJet/releases/download/v6.6/BarkoJet-v6.6.apk)
 - **Windows kurulum:** [BarkoJet-v6.6.msi](https://github.com/Erdincozy/BarkoJet/releases/download/v6.6/BarkoJet-v6.6.msi)
 - **Windows taşınabilir:** [BarkoJet-v6.6-Windows.zip](https://github.com/Erdincozy/BarkoJet/releases/download/v6.6/BarkoJet-v6.6-Windows.zip)
-- **Tek dosya HTML:** [BarkoJet_Pro_v6.6_Offline.html](https://github.com/Erdincozy/BarkoJet/releases/download/v6.6/BarkoJet_Pro_v6.6_Offline.html)
 
 Ana sayfa: https://erdincozy.github.io/BarkoJet/ · Gizlilik: https://erdincozy.github.io/BarkoJet/privacy.html
 
