@@ -20,7 +20,7 @@ Ana sayfa: https://erdincozy.github.io/BarkoJet/ · Gizlilik: https://erdincozy.
 
 ![Ana ekran (koyu)](gorseller/ana-ekran-koyu.png)
 
-![Kamera](gorseller/kamera.png)
+![Kamera](gorseller/kamera-barkod.png)
 
 ![Drive yedek](gorseller/drive-yedek.png)
 
