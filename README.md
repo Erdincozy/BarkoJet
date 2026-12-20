@@ -27,3 +27,7 @@ Ana sayfa: https://erdincozy.github.io/BarkoJet/ · Gizlilik: https://erdincozy.
 ## Yasal uyarı
 
 BarkoJet mali belge üretmez. Programın çıktısı bilgi fişidir, mali değeri yoktur; yazar kasa fişi veya faturanın yerine geçmez ve satış belgesi olarak müşteriye verilmemelidir. Mali belgenin düzenlenmesi ve varsa entegrasyon yükümlülüğü kullanan işletmeye aittir; tereddütte mali müşavirinize danışın.
+
+## Telif ve Kullanım Şartları
+
+Geliştiricilere ve firmalara duyuru: BarkoJet'in yazılımı, tasarımı, adı ve görselleri sahibine aittir. Program, kişisel ve işletme içi ücretsiz kullanım için sunulmuştur. Sahibinin yazılı izni olmaksızın programın tamamı veya bir bölümü kopyalanamaz, değiştirilemez, başka adla dağıtılamaz, satılamaz ve ticari bir ürünün parçası olarak kullanılamaz. Bu hükümlere aykırı kullanım halinde yasal haklar saklıdır. © 2026 Erdinç Özyıldırım. Tüm hakları saklıdır.
