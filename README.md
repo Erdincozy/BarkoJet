@@ -1,3 +1,5 @@
+![BarkoJet](gorseller/tanitim.jpg)
+
 # BarkoJet
 
 BarkoJet, işletme içi ön muhasebe, stok, barkod ve satış takibi programıdır. Ürünler, satış, veresiye, raporlar ve ayarlar tek programda çalışır; veriler cihazda durur, istenirse kullanıcının kendi Google Drive hesabına yedeklenir.
@@ -10,6 +12,18 @@ BarkoJet, işletme içi ön muhasebe, stok, barkod ve satış takibi programıd�
 - **Tek dosya HTML:** [BarkoJet_Pro_v6.6_Offline.html](https://github.com/Erdincozy/BarkoJet/releases/download/v6.6/BarkoJet_Pro_v6.6_Offline.html)
 
 Ana sayfa: https://erdincozy.github.io/BarkoJet/ · Gizlilik: https://erdincozy.github.io/BarkoJet/privacy.html
+
+## Ekran Görüntüleri
+
+![Masaüstü ve mobil tanıtım](gorseller/tanitim-masaustu.jpg)
+
+![Ana ekran (açık)](gorseller/ana-ekran-acik.png)
+
+![Ana ekran (koyu)](gorseller/ana-ekran-koyu.png)
+
+![Kamera](gorseller/kamera.png)
+
+![Drive yedek](gorseller/drive-yedek.png)
 
 ## Yasal uyarı
 
